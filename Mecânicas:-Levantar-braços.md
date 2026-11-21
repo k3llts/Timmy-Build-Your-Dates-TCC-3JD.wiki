@@ -1,0 +1,1 @@
+mostrar o código e explicar como os braços esticam
