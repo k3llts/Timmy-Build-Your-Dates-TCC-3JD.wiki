@@ -1,0 +1,1 @@
+explicar a implementação dessas mecanicas básicas que são feitas de forma diferente por causa das joints
