@@ -1,0 +1,1 @@
+Explicar a forma como a animação foi feita (pq é feita de um jeito diferente por causa das joints)
