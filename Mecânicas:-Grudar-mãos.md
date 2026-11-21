@@ -1,0 +1,1 @@
+mostrar o código explicar como funciona e resultado em jogo
