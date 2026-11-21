@@ -1,0 +1,1 @@
+explicando os presentes de cada cena, como o código usa eles com o botão "itens" do menu inicial
