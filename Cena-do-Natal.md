@@ -5,7 +5,7 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 * geladeiras grandes
 * geladeiras pequenas
 * freezer de chão
-* máquina de auto atendimento.  
+* máquina de auto atendimento. 
 
 
 <p align="center">
@@ -14,11 +14,18 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 ## Decorações:
  As decorações usadas para transformar o mercado em um lugar natalino foram respectivamente, uma arvore bem grande, um biscoito de gengibre que vai ser usado de diferentes tamanhos, bolinhas metálicas coloridas que vão ficar espalhadas pelo mercado, serão usadas diferentes cores e tamanhos.  
 
-<img width="300" height="500" alt="Captura_de_tela_2026-11-12_213552" src="https://github.com/user-attachments/assets/2e9e63f3-e75a-42ca-abb9-3e81705ddba1" /><img width="250" height="250 " alt="image" src="https://github.com/user-attachments/assets/e1e92e56-bc01-4a5d-b87f-97cdba12f74f"/><img width="250" height="250" alt="Captura_de_tela_2026-11-23_160349" src="https://github.com/user-attachments/assets/e79b498a-d7d7-4c94-80aa-aa653c00b8b5" />
+* Árvore de Natal, embora bem simpática a distância sua belíssima presença e charme se destacam ao se aproximar junto a grande melodia natalina que completa sua aura  
+<img width="150" height="250" alt="Captura_de_tela_2026-11-12_213552" src="https://github.com/user-attachments/assets/2e9e63f3-e75a-42ca-abb9-3e81705ddba1" />  
+
+* Biscoito de gengibre, este grandioso e saboroso amigo das épocas festivas está ansioso para te encontrar nas prateleiras da nossa loja!  
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/e1e92e56-bc01-4a5d-b87f-97cdba12f74f"/>  
+  
+* Bolinha da árvore de natal, pode parecer pequena e com pouca presença quando solitária, está mesma se torna indispensável á decoração quando se une as suas demais
+<img width="150" height="150" alt="Captura_de_tela_2026-11-23_160349" src="https://github.com/user-attachments/assets/e79b498a-d7d7-4c94-80aa-aa653c00b8b5" />
 
   
 ## Música: 
-Nossa opção de música foi simples, fazer algo que todos automaticamente sentem que é o natal, se assimilando ao clássico mas o que tentamos alcançar é algo mais comercial e menos artístico, nossa produção procurou mais especificamente fazer algo relacionado ao natal estadunidense, principalmente por lembrar o clima de frio e a tradição de enfeites. Um clima mais animado lembrando filme de natal antigo, mas não tão casual, e sim algo que você espera ver em comerciais ou shoppings.
+Nossa opção de música foi simples, fazer algo que todos automaticamente sentem que é o natal, se assimilando ao clássico mas o que tentamos alcançar é algo mais comercial e menos artístico, nossa produção procurou mais especificamente fazer algo relacionado ao natal estadunidense, principalmente por lembrar o clima de frio e a tradição de enfeites. Um clima mais animado lembrando um filme de natal antigo, que não é tão casual, mas sim algo que você espera ver em comerciais ou shoppings.
 
 ## Luzes:
 Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, durante a fase de natal as luzes terão um tema de cores puxado para o frio, lembrando o inverno, logo a cor que usamos foi azul, mas mais claro quase branco para não tomar toda a cena com a cor, essa escolha de cor tem como objetivo lembrar a neve e junto com a música o clima de inverno e natal dos EUA.
