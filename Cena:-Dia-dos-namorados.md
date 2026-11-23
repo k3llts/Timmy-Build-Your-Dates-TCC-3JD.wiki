@@ -9,10 +9,10 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
  Vai ter ainda, com imagem
 
 ## Música:
- A música de temática para a fase de dia dos namorados é uma música um pouco lenta e tranquila mas não algo completamente parado, um som que consegue encontrar equilíbrio entre uma melodia calma e um toque animado, com o objetivo de passar um conforto caloroso, fazendo o jogador sentir algo quase romântico durante a fase.  
+ A música temática para a fase de dia dos namorados é uma música com um ritmo mais lento e tranquilo, mas não é algo completamente parado. Um som que consegue encontrar equilíbrio entre uma melodia calma e um toque animado, com o objetivo de passar um conforto caloroso, fazendo o jogador sentir algo quase romântico durante a fase.  
   
 ## Luzes:
- Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, a iluminação escolhida teve sua cor mais aproximada do vermelho, porém para não ficar tão intenso foi levado para um tom mais claro quase rosa, dessa forma deixando o jogador confortável, além de combinar com a música, que juntas, luz e música transformam a fase em algo mais acolhedor e tranquilo.  
+ Em todas as iluminações, a cor é minimamente alterada para dar um pequeno efeito desejado, dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, a iluminação escolhida teve sua cor mais aproximada do vermelho, porém para não ficar tão intenso foi levado para um tom mais claro quase rosa, dessa forma deixando o jogador confortável, além de combinar com a música, que juntas, luz e música transformam a fase em algo mais acolhedor e tranquilo.  
 ### COLOCAR IMAGEM QUANDO PRONTO
   
 ## Presentes:  
