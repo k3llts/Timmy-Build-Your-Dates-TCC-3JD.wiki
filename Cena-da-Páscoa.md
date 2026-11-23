@@ -18,7 +18,7 @@ colocar as imagem q falta nessa pirituba
 n tem ainda  
   
 ## Luzes: 
-Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, para representar o ambiente de páscoa, nós optamos por uma luz com tom amarelo claro mas bem notável, não por ser forte mas por se destacar em relação aos arredores, a intenção é que essa cor traga imediatamente felicidade e animação ao jogador, deixando ele empolgado, juntamente com uma música trazendo um lugar que da vontade de pular e correr, é feito majoritariamente para a diversão público infantil.
+Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, para representar o ambiente de páscoa, nós optamos por uma luz com tom amarelo claro mas bem notável, não por ser forte mas por se destacar em relação aos arredores, a intenção é que essa cor traga imediatamente felicidade e animação ao jogador, deixando ele empolgado, juntamente com uma música trazendo um lugar que da vontade de pular e correr, é feito majoritariamente para a diversão do público infantil.
 
 ## Presentes:  
 Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado, e suas descrições são:  
