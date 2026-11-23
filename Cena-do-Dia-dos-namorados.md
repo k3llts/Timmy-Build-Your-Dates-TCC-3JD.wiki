@@ -1,11 +1,4 @@
-# Construção da fase  
-Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e três dessas cenas são jogáveis. Todas as cenas jogáveis possuem a mesma estrutura básica e organização de mercado, construído usando modelos 3D criados pelo nosso grupo, as diferenças entre as fases serão apenas as decorações, presentes da fase, música e luzes. O restante dos itens será organizado da mesma forma em todas as cenas jogáveis
-* prateleira de dois lados
-* prateleira de um lado
-* geladeiras grandes
-* geladeiras pequenas
-* freezer de chão
-* máquina de auto atendimento.  
+
 
 
   <p align="center">
