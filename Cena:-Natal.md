@@ -1,5 +1,12 @@
-# Construção  
-Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e três dessas cenas são jogáveis. Todas as cenas jogáveis possuem a mesma estrutura básica e organização de mercado, construído usando modelos 3D criados pelo nosso grupo, prateleira de dois lados, prateleira de um lado, geladeiras grandes, geladeiras pequenas, freezer de chão e máquina de auto atendimento. Cada cena jogável é diferenciada pelas decorações, presentes da fase, música e luzes.
+# Construção da fase  
+Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e três dessas cenas são jogáveis. Todas as cenas jogáveis possuem a mesma estrutura básica e organização de mercado, construído usando modelos 3D criados pelo nosso grupo, as diferenças entre as fases serão apenas as decorações, presentes da fase, música e luzes. O restante dos itens será organizado da mesma forma em todas as cenas jogáveis
+* prateleira de dois lados
+* prateleira de um lado
+* geladeiras grandes
+* geladeiras pequenas
+* freezer de chão
+* máquina de auto atendimento.  
+
 
 <p align="center">
 <img width="900" height="500" alt="mas bá" src="https://github.com/user-attachments/assets/7dda0733-c4a1-41b0-b3bd-f45bf3f5344f" />  
@@ -18,7 +25,7 @@ Em todas as iluminações a cor é minimamente alterada para dar um pequeno efei
 IMAGEM PRA COLOCAR
 
 ## Presentes:
-Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado representado foram: 
+Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado, e suas descrições são: 
 * Presente Ruim: Bengala doce, Seu presente especial, para uma pessoa especial, duran uma data tão especial, é um singular doce, que só tem gosto de açucar.
 
 <img width="150" height="200" alt="image (1)" src="https://github.com/user-attachments/assets/a9f4271f-bc51-482e-97d8-4decf94db795" />
@@ -32,4 +39,4 @@ Todas as fases possuem três presentes, os presentes escolhidos para representar
 <img width="200" height="200" alt="image (4)" src="https://github.com/user-attachments/assets/eba4bc36-e4e6-4589-8417-33a8547ff8bc" />
 
 ### Observação:
-Todos os modelos 3D, imagens, videos, textos, músicas e outros componentes usados na construção da gamificação como um todo, foram criados e enfeitados por componentes da nossa equipe de desenvolvimento, nada foi pego pronto de nenhum lugar.
+Todos os modelos 3D, imagens, videos, textos, músicas e outros componentes usados na construção da gamificação como um todo, foram criados e enfeitados por componentes da nossa equipe de desenvolvimento, nenhum dos componentes foram retirados de fontes externas.
