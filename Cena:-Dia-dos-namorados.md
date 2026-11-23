@@ -1,1 +1,36 @@
-conteúdo descrevendo detalhadamente o conteúdo que constrói a fase
+# Montagem  
+Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e três dessas cenas são jogáveis. Todas as cenas jogáveis possuem a mesma estrutura básica e organização de mercado, construído usando modelos 3D criados pelo nosso grupo, prateleira de dois lados, prateleira de um lado, geladeiras grandes, geladeiras pequenas, freezer de chão e máquina de auto atendimento. Cada cena jogável é diferenciada pelas decorações, presentes da fase, música e luzes.
+
+  <p align="center">
+<img width="900" height="500" alt="mas bá" src="https://github.com/user-attachments/assets/ee8e6945-80c7-48d9-bd22-7b28ed7a3d5f" />
+ </p>  
+  
+## Decorações:  
+ Vai ter ainda, com imagem
+
+## Música:
+ A música de temática para a fase de dia dos namorados é uma música um pouco lenta e tranquila mas não algo completamente parado, um som que consegue encontrar equilíbrio entre uma melodia calma e um toque animado, com o objetivo de passar um conforto caloroso, fazendo o jogador sentir algo quase romântico durante a fase.  
+  
+## Luzes:
+ Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, a iluminação escolhida teve sua cor mais aproximada do vermelho, porém para não ficar tão intenso foi levado para um tom mais claro quase rosa, dessa forma deixando o jogador confortável, além de combinar com a música, que juntas, luz e música transformam a fase em algo mais acolhedor e tranquilo.  
+### COLOCAR IMAGEM QUANDO PRONTO
+  
+## Presentes:  
+Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado representado foram:  
+* Presente Ruim: Caixa de bombom normal, Uma caixa com diversos tipos de chocolate, uma ótima escolha para quem busca um melhor custo benefício , mas ninguém garante que você não pegou isso de ultima por ter se esquecido dessa data importante.    
+
+<p align="center">
+<img width="200" height="150" alt="caixa de bombom normal" src="https://github.com/user-attachments/assets/61bf846b-3d44-4fb2-bad0-d6e3fa1dada3" />
+
+* Presente Bom: Caixa de coração, Um coração cheio de chocolates dentro é tudo para seu parceiro, mostra carinho e dedicação na escolha do presente. Mas é comida não dura muito  
+
+<p align="center">
+<img width="200" height="150" alt="caixa de bombom coracao" src="https://github.com/user-attachments/assets/1e11a0fa-ba3b-4453-b6fe-339d4837f577" />
+
+* Presente maravilhoso: Urso de pelúcia, Quem não quer ganhar um ursinho de pelúcia do ursão ou ursona que chamamos de companheiro, não é mesmo?  
+
+<p align="center">
+<img width="150" height="200" alt="urso texturizado" src="https://github.com/user-attachments/assets/7f3e5f37-c5bd-44cd-9a16-9115cf441eb8" />  
+  
+### Observação:
+Todos os modelos 3D, imagens, videos, textos, músicas e outros componentes usados na construção da gamificação como um todo, foram criados e enfeitados por componentes da nossa equipe de desenvolvimento, nada foi pego pronto de nenhum lugar.
