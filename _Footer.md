@@ -2,11 +2,11 @@
  - [Introdução](introdução)
 
 ## 2. Cenas
- - [Cena: Menu Inicial](Cena-Menu-Inicial)
- - [Cena: Dia dos namorados](Cena-Dia-dos-namorados)
- - [Cena: Páscoa](Cena-Páscoa)
- - [Cena: Natal](Cena-Natal)
- - [Cena: Fim de jogo](Cena-Fim-de-jogo)
+ - [Cena do Menu Inicial](Cena-do-Menu-Inicial)
+ - [Cena do Dia dos namorados](Cena-do-Dia-dos-namorados)
+ - [Cena da Páscoa](Cena-da-Páscoa)
+ - [Cena do Natal](Cena-do-Natal)
+ - [Cena do Fim de jogo](Cena-do-Fim-de-jogo)
 
 ## 3. Mecânicas
  - [Mecânicas básicas: Andar e Pular](Mecânicas-básicas-Andar-e-Pular)
