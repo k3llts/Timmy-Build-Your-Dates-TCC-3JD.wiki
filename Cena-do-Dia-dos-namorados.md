@@ -8,7 +8,7 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 * máquina de auto atendimento.  
 
 <p align="center">
-<img width="900" height="500" alt="mas bá" src="https://github.com/user-attachments/assets/ee8e6945-80c7-48d9-bd22-7b28ed7a3d5f" />
+<img width="800" height="450" alt="mas bá" src="https://github.com/user-attachments/assets/ee8e6945-80c7-48d9-bd22-7b28ed7a3d5f" />
  </p>  
   
 ## Decorações:  
