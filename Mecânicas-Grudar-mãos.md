@@ -13,3 +13,7 @@ Quando o botão do mouse for solto, caso exista alguma junta nas mãos ou em qua
 
 ## Por quê
 O motivo de escolhermos utilizar a fixed joint em vez de outras, é pelo fato de que cada joint tem seu objetivo e funcionalidade dentro da unity, a Fixed Joint na unity tem o objetivo de prender dois objetos com Rigidbody usando o motor de física. Assim, fazendo com que se movam juntos pelo cenário como uma peça única, sem alterar a hierarquia. A joint trava apenas a posição e a rotação entre eles mantendo o movimento normal sob gravidade e forças externas.
+
+# Na Prática:
+
+https://github.com/user-attachments/assets/0c8614ae-895f-4545-a6dd-e468a9c2f1de
