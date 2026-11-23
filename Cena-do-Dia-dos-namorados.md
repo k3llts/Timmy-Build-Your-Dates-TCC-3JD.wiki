@@ -24,7 +24,7 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 ### COLOCAR IMAGEM QUANDO PRONTO
   
 ## Presentes:  
-Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado representado foram:  
+Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado e suas descrições são:  
 * Presente Ruim: Caixa de bombom normal, Uma caixa com diversos tipos de chocolate, uma ótima escolha para quem busca um melhor custo benefício , mas ninguém garante que você não pegou isso de ultima por ter se esquecido dessa data importante.    
 
 <p align="center">
@@ -41,4 +41,4 @@ Todas as fases possuem três presentes, os presentes escolhidos para representar
 <img width="150" height="200" alt="urso texturizado" src="https://github.com/user-attachments/assets/7f3e5f37-c5bd-44cd-9a16-9115cf441eb8" />  
   
 ### Observação:
-Todos os modelos 3D, imagens, videos, textos, músicas e outros componentes usados na construção da gamificação como um todo, foram criados e enfeitados por componentes da nossa equipe de desenvolvimento, nada foi pego pronto de nenhum lugar.
+Todos os modelos 3D, imagens, videos, textos, músicas e outros componentes usados na construção da gamificação como um todo, foram criados e enfeitados por componentes da nossa equipe de desenvolvimento, nenhum dos componentes foram retirados de fontes externas.
