@@ -9,6 +9,6 @@
  - [Cena do Fim de jogo](Cena-do-Fim-de-jogo)
 
 ## 3. Mecânicas
- - [Mecânicas básicas: Andar e Pular](Mecânicas-básicas-Andar-e-Pular)
- - [Mecânicas: Levantar braços](Mecânicas-Levantar-braços)
- - [Mecânicas: Grudar mãos](Mecânicas-Grudar-mãos)
+ - [Andar e Pular](Mecânicas-básicas-Andar-e-Pular)
+ - [Levantar braços](Mecânicas-Levantar-braços)
+ - [Grudar mãos](Mecânicas-Grudar-mãos)
