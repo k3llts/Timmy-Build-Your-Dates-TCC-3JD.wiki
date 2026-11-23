@@ -9,7 +9,7 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 
 
 <p align="center">
-<img width="900" height="500" alt="mas bá" src="https://github.com/user-attachments/assets/7dda0733-c4a1-41b0-b3bd-f45bf3f5344f" />  
+<img width="800" height="450" alt="mas bá" src="https://github.com/user-attachments/assets/7dda0733-c4a1-41b0-b3bd-f45bf3f5344f" />  
   
 ## Decorações:
  As decorações usadas para transformar o mercado em um lugar natalino foram respectivamente, uma arvore bem grande, um biscoito de gengibre que vai ser usado de diferentes tamanhos, bolinhas metálicas coloridas que vão ficar espalhadas pelo mercado, serão usadas diferentes cores e tamanhos.  
