@@ -35,5 +35,6 @@ E por ultimo, nós vamos até o Update e criamos o "if", que só vai ser ativo s
 
 ***
 ## ChecarChão
-o Código ChecarChão fica nos pés do jogador, e é responsável por transformar o TocandoChao em "true" novamente para permitir que o jogador pule quando encostar no chão, o código é bem simples, tudo que ele faz é esperar por uma colisão, no momento que algo colide com o objeto que tem o código ele olha a "tag" do objeto que colidiu, se for "chao" ele vai chamar uma função, essa função vai até o código de pulo e diz que TocandoChao é "true" novamente, se a tag não for "chao" nada acontece.
+o Código ChecarChão fica nos pés do jogador, e é responsável por transformar o TocandoChao em "true" novamente para permitir que o jogador pule quando encostar no chão, o código é bem simples, tudo que ele faz é esperar por uma colisão, no momento que algo colide com o objeto que tem o código ele olha a "tag" do objeto que colidiu, se for "chao" ele vai chamar uma função, essa função vai até o código de pulo e diz que TocandoChao é "true" novamente, se a tag não for "chao" nada acontece.  
+  
 <img width="628" height="599" alt="image" src="https://github.com/user-attachments/assets/2563de34-00e9-4ca9-9882-4483698d86e6" />
