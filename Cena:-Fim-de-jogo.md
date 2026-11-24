@@ -1,1 +1,0 @@
-descrevendo o que possui e o que acontece na cena do final do jogo
