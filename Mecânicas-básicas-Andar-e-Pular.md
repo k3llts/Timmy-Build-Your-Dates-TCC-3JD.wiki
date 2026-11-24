@@ -1,1 +1,19 @@
-explicar a implementação dessas mecanicas básicas que são feitas de forma diferente por causa das joints
+# Andar
+## Funcionamento com código
+O código que fizemos para que o jogador pudesse se mexer pelo mapa é separado pelos seguintes passos:
+* Para começar foi criado dois float (numero, inteiro ou quebrado), para receberem os valores de "vertical" e "horizontal", que são parâmetros da própria engine (unity), que são usados para saber se o jogador clicou nas teclas de movimento no teclado (wasd/setinhas). Os valores funcionam da seguinte maneira, se o jogador clica "D" ou a seta da direita o valor de "horizontal" vira 1, mas se ele clica "A" ou a seta da esquerda, "horizontal" se torna -1, se não clicar em nada é 0, mesma coisa com "vertical".
+* Depois nós pegamos os valores da frente e direita da câmera, utilizando Vector3, que pega os valores em relação ao mundo em todas as 3 dimensões, esses valores funcionam da mesma forma que "horizontal" e "vertical", mas sem influência do jogador, eles mudam conforme a posição e rotação da câmera no mundo
+<img width="600" height="200" alt="Captura de tela 2026-11-24 131240" src="https://github.com/user-attachments/assets/c0d5d121-d1f9-404a-8905-2ef465502b34" />  
+  
+   
+* Em seguida nós pegamos os valores da câmera e alteramos para que o valor de "Y" sempre seja 0, isso vai impedir que a altura em que a câmera está olhando interfira no movimento jogador, se a câmera olhar para baixo a força do movimento não vai fazer o jogador se arrastar pelo chão, mesma coisa para cima.
+* Quando você zera um dos vetores você deixa os valores totais dos vetores menor que o normal, o que significa que no momento de calcular o movimento, o valor pode ficar quebrado, um dos erros que pode acontecer seria que quanto mais baixo o jogador olhasse mais lento o personagem iria andar, até ficar completamente parado. Usar o normalize ajusta esses valores e corrige possíveis erros no movimento
+<img width="700" height="150" alt="Captura de tela 2026-11-24 131250" src="https://github.com/user-attachments/assets/f484d44f-dbdd-4981-8a1e-bd199c1fbb57" />  
+  
+* O próximo passo é pegar todos esses valores, e usar eles para calcular a direção utilizando outro Vector3, ao pegar esses valores e fazer essa equação nós conseguimos um resultado que a engine pode ler como uma direção no mundo 3D.
+* Por ultimo nós pegamos essa direção e utilizamos ela em outra equação, mas dessa vez é para adicionar a força para fazer o jogador andar na direção certa quando segura as teclas.  
+  <img width="1100" height="150" alt="Captura de tela 2026-11-24 131301" src="https://github.com/user-attachments/assets/769bcd36-5bc6-4a89-bc4e-9bb1234c169e" />  
+## Por quê
+O motivo do nosso código de movimento ser diferente e mais complicado que a maioria, a nossa gamificação é baseada em fisica, ou seja tudo vai ser afetado pela física, nós fizemos isso para deixar o jogo mais descontraído, para isso nós decidimos usar "configurable joint" (junta configuravel) no personagem, por conta disso a forma como o código mexe com corpo do personagem faz diferença, e se for feito da maneira convencional podem ocorrer muitos erros entre os dois, por isso a solução que encontramos foi fazer o código de forma mais detalhada, e ao final dele usar o "transform.translate", essa linha faz com que o movimento aplicado não seja um "empurrão" mas sim como se fosse um pequeno "teleporte" na direção desejada, mantendo todos os componentes ele força o movimento na direção ao invés de simplesmente puxar.  
+  
+Usar o "transform.translate" pode causar outros erros pequenos, como o personagem não está sendo puxado, ele está sendo "teleportado" alguns milimetros ou menos na direção que o jogador está andando, isso pode acabar por causar erros ao colidir com hitbox muito finas, quando o jogador anda e colide com essa hitbox, dependendo da forma que isso acontece uma parte do corpo do jogador pode atravessar essa hitbox. O erro é reconhecido, porém era a unica forma de fazer o jogador se mexer "normalmente" com os nossos conhecimentos.
