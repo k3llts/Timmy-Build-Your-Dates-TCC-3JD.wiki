@@ -1,5 +1,5 @@
 # Funcionamento:
-O código para fazer os braços levantarem é bem simples, mas depende da posição dos braços no jogo. Para fazer os braços levantarem o método usado foi, colocar os braços com configurable joint (junta configuravel) na posição de estar esticado, e administrar a força da mola e do amortecedor via código.
+O código para fazer os braços levantarem é simples, e depende da apenas posição dos braços no jogo. Para fazer os braços levantarem o método usado foi, colocar configurable joint (junta configuravel) nos braços, e rotacionar os braços, até que eles estejam esticados, e administrar a força da mola e do amortecedor via código.
 * para começar a posição dos braços, a posição dos braços foi feita utilizando a rotação, todos os ossos do braço estão interligados pelo configurable joint, então a única coisa necessária foi mudar a rotação do ombro.
 <img width="350" height="200" alt="Captura de tela 2026-11-24 143058" src="https://github.com/user-attachments/assets/e3c06139-1269-4f03-864c-97e9c24a2237" />
 
