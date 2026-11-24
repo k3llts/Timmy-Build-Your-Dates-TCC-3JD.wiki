@@ -17,3 +17,23 @@ O código que fizemos para que o jogador pudesse se mexer pelo mapa é separado 
 O motivo do nosso código de movimento ser diferente e mais complicado que a maioria, a nossa gamificação é baseada em fisica, ou seja tudo vai ser afetado pela física, nós fizemos isso para deixar o jogo mais descontraído, para isso nós decidimos usar "configurable joint" (junta configuravel) no personagem, por conta disso a forma como o código mexe com corpo do personagem faz diferença, e se for feito da maneira convencional podem ocorrer muitos erros entre os dois, por isso a solução que encontramos foi fazer o código de forma mais detalhada, e ao final dele usar o "transform.translate", essa linha faz com que o movimento aplicado não seja um "empurrão" mas sim como se fosse um pequeno "teleporte" na direção desejada, mantendo todos os componentes ele força o movimento na direção ao invés de simplesmente puxar.  
   
 Usar o "transform.translate" pode causar outros erros pequenos, como o personagem não está sendo puxado, ele está sendo "teleportado" alguns milimetros ou menos na direção que o jogador está andando, isso pode acabar por causar erros ao colidir com hitbox muito finas, quando o jogador anda e colide com essa hitbox, dependendo da forma que isso acontece uma parte do corpo do jogador pode atravessar essa hitbox. O erro é reconhecido, porém era a unica forma de fazer o jogador se mexer "normalmente" com os nossos conhecimentos.
+
+***
+# Pular
+Fazer o pulo contiunua simples da mesma forma que seria na maioria das ocasiões, para começar a gente cria as variáveis, depois escrevemos a função que adiciona a força para cima, criamos o "if" que vai ser ativado e chamar a função.  
+<img width="558" height="174" alt="Captura de tela 2026-11-24 170242" src="https://github.com/user-attachments/assets/456a8185-4b26-488b-8c12-eb72d3183c3e" />  
+* rb: É o rigidbody (física) do objeto onde vamos colocar o código.
+* forcaPulo: guarda um valor que vai ser usado como quantidade de força na hora de pular, e por estar público pode ser alterado no "inspector" sem a necessidade de abrir o código.
+* TocandoChao: uma variável booleana, que vai permitir o código saber se o jogador tocou no chão ou se está no ar, para impedir que o jogador pule no ar e para saber em qual momento o jogador pode pular novamente
+
+## Função:
+<img width="650" height="120" alt="Captura de tela 2026-11-24 170448" src="https://github.com/user-attachments/assets/c0f04bbd-853a-437d-a67a-49f5a1e277ba" />  
+  
+Como pode ser visto, a função "Pular()" usa o rigidbody, Vector3 e o forcaPulo para adicionar uma força momentânea para cima, e transforma o TocandoChao em false para o código saber se o jogador pode pular.  
+<img width="650" height="180" alt="image" src="https://github.com/user-attachments/assets/ce678b10-6266-47a8-bb73-1b8bc94a3430" />  
+E por ultimo, nós vamos até o Update e criamos o "if", que só vai ser ativo se o jogador clicar na tecla "espaço" e se TocandoChao for "true", se essas condições forem atendidas a função "Pular()" é chamada.
+
+***
+## ChecarChão
+o Código ChecarChão fica nos pés do jogador, e é responsável por transformar o TocandoChao em "true" novamente para permitir que o jogador pule quando encostar no chão, o código é bem simples, tudo que ele faz é esperar por uma colisão, no momento que algo colide com o objeto que tem o código ele olha a "tag" do objeto que colidiu, se for "chao" ele vai chamar uma função, essa função vai até o código de pulo e diz que TocandoChao é "true" novamente, se a tag não for "chao" nada acontece.
+<img width="628" height="599" alt="image" src="https://github.com/user-attachments/assets/2563de34-00e9-4ca9-9882-4483698d86e6" />
