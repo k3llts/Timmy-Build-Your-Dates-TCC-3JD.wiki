@@ -33,7 +33,8 @@ IMAGEM PRA COLOCAR
 
 ## Presentes:
 Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado, e suas descrições são: 
-* Presente Ruim: Bengala doce, Seu presente especial, para uma pessoa especial, duran uma data tão especial, é um singular doce, que só tem gosto de açucar.
+
+* Presente Ruim: Bengala doce, Seu presente especial... para sua pessoa especial... durante uma data tão especial... é um singular doce...? Reflita sobre seus conceitos.
 
 <img width="150" height="200" alt="image (1)" src="https://github.com/user-attachments/assets/a9f4271f-bc51-482e-97d8-4decf94db795" />
 
@@ -41,7 +42,7 @@ Todas as fases possuem três presentes, os presentes escolhidos para representar
 
 <img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/19ae49f7-26df-4843-a4f4-b7b314dafa43" />
 
-* Presente Maravilhoso: Globo de neve, Uma grande lembrança dos momentos especiais com aquela pessoa amada, em casa, juntos, tomando um chocolate quente, assistindo um filme debaixo de uma coberta, as memórias de momentos assim não têm preço
+* Presente Maravilhoso: Globo de neve, Uma grande lembrança dos momentos especiais com aquela pessoa amada, em casa, juntos, tomando um chocolate quente, assistindo um filme debaixo de uma coberta, as memórias de momentos assim não têm preço!
 
 <img width="200" height="200" alt="image (4)" src="https://github.com/user-attachments/assets/eba4bc36-e4e6-4589-8417-33a8547ff8bc" />
 
