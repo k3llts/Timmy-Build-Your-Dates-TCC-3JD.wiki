@@ -23,8 +23,11 @@ Para a páscoa as decorações são simples, mantém a tradição dos ovos de p�
 
 ## Música:  
 Para a páscoa, a intenção ao criar a música é deixar o jogador alegre, pensando em um coelhinho saltitante a animado, o que queremos é que os jogadores, enquanto a procura dos presente, sintam vontade de correr e pular como crianças, enquanto exploram o mercado, e junto a cada um dos presentes simbólicos da data, faze-los relembrar a infância.
+
 ## Luzes: 
-Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, para representar o ambiente de páscoa, nós optamos por uma luz com tom amarelo claro mas bem notável, não por ser forte mas por se destacar em relação aos arredores, a intenção é que essa cor traga imediatamente felicidade e animação ao jogador, deixando ele empolgado, juntamente com uma música trazendo um lugar que da vontade de pular e correr, é feito majoritariamente para a diversão do público infantil.
+Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, para representar o ambiente de páscoa, nós optamos por uma luz com tom amarelo claro mas bem notável, não por ser forte mas por se destacar em relação aos arredores, a intenção é que essa cor traga imediatamente felicidade e animação ao jogador, deixando ele empolgado, juntamente com uma música trazendo um lugar que da vontade de pular e correr, é feito majoritariamente para a diversão do público infantil.  
+<img width="600" height="300" alt="Captura de tela 2026-11-26 180433" src="https://github.com/user-attachments/assets/6f4b3a21-32a7-4093-a7af-4dd97fc23412" />
+
 
 ## Presentes:  
 Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado, e suas descrições são:  
