@@ -12,11 +12,17 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
   
 ## decorações:  
 Para a páscoa as decorações são simples, mantém a tradição dos ovos de páscoa e do coelhinho, então para enfeitar o mercado os modelos usados são, patinhas de coelho, que serão espalhadas pelo chão do mercado, e poderão indicar o local onde um presente estará escondido, uma parreira de ovos de páscoa, para deixar vários ovos à mostra, e possivelmente esconder um presente.
-colocar as imagem q falta nessa pirituba
- 
-## Música:  
-n tem ainda  
+* Pelúcia de coelho:  
+<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/fcf4f3d6-6a16-4ba8-9072-c141f25d77e8" />  
   
+* Patinhas de coelho:
+<img width="250" height="150" alt="image (1)" src="https://github.com/user-attachments/assets/ec5f1775-fb85-4971-9b24-1de9be2c80ae" />
+
+* parreira de ovos:
+<img width="300" height="200" alt="image (2)" src="https://github.com/user-attachments/assets/ec5c6a27-70b0-4b9a-b408-76282bd75da6" />
+
+## Música:  
+Para a páscoa, a intenção ao criar a música é deixar o jogador alegre, pensando em um coelhinho saltitante a animado, o que queremos é que os jogadores, enquanto a procura dos presente, sintam vontade de correr e pular como crianças, enquanto exploram o mercado, e junto a cada um dos presentes simbólicos da data, faze-los relembrar a infância.
 ## Luzes: 
 Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, para representar o ambiente de páscoa, nós optamos por uma luz com tom amarelo claro mas bem notável, não por ser forte mas por se destacar em relação aos arredores, a intenção é que essa cor traga imediatamente felicidade e animação ao jogador, deixando ele empolgado, juntamente com uma música trazendo um lugar que da vontade de pular e correr, é feito majoritariamente para a diversão do público infantil.
 
