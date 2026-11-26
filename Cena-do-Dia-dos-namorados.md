@@ -7,9 +7,8 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 * freezer de chão
 * máquina de auto atendimento.  
 
-<p align="center">
-<img width="800" height="450" alt="mas bá" src="https://github.com/user-attachments/assets/ee8e6945-80c7-48d9-bd22-7b28ed7a3d5f" />
- </p>  
+<img width="850" height="400" alt="Captura de tela 2026-11-26 155803" src="https://github.com/user-attachments/assets/9a97fb7e-0e54-4b49-86f2-a133115d0f89" />
+
   
 ## Decorações:  
  Vai ter ainda, com imagem
