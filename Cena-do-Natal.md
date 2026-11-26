@@ -28,8 +28,9 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 Nossa opção de música foi simples, fazer algo que todos automaticamente sentem que é o natal, se assimilando ao clássico mas o que tentamos alcançar é algo mais comercial e menos artístico, nossa produção procurou mais especificamente fazer algo relacionado ao natal estadunidense, principalmente por lembrar o clima de frio e a tradição de enfeites. Um clima mais animado lembrando um filme de natal antigo, que não é tão casual, mas sim algo que você espera ver em comerciais ou shoppings.
 
 ## Luzes:
-Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, durante a fase de natal as luzes terão um tema de cores puxado para o frio, lembrando o inverno, logo a cor que usamos foi azul, mas mais claro quase branco para não tomar toda a cena com a cor, essa escolha de cor tem como objetivo lembrar a neve e junto com a música o clima de inverno e natal dos EUA.
-IMAGEM PRA COLOCAR
+Em todas as iluminações a cor é minimamente alterada para dar um pequeno efeito desejado dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, durante a fase de natal as luzes terão um tema de cores puxado para o frio, lembrando o inverno, logo a cor que usamos foi azul, mas mais claro quase branco para não tomar toda a cena com a cor, essa escolha de cor tem como objetivo lembrar a neve e junto com a música o clima de inverno e natal dos EUA.  
+<img width="600" height="320" alt="Captura de tela 2026-11-26 180140" src="https://github.com/user-attachments/assets/29347903-07e0-4505-968f-9f04b46ee198" />
+
 
 ## Presentes:
 Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado, e suas descrições são: 
