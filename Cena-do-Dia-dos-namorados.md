@@ -19,23 +19,21 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
   
 ## Luzes:
  Em todas as iluminações, a cor é minimamente alterada para dar um pequeno efeito desejado, dependendo da época do ano onde se passa o feriado da fase ou da imagem que a sociedade têm do feriado, a iluminação escolhida teve sua cor mais aproximada do vermelho, porém para não ficar tão intenso foi levado para um tom mais claro quase rosa, dessa forma deixando o jogador confortável, além de combinar com a música, que juntas, luz e música transformam a fase em algo mais acolhedor e tranquilo.  
-### COLOCAR IMAGEM QUANDO PRONTO
+<img width="800" height="400" alt="Captura de tela 2026-11-26 180304" src="https://github.com/user-attachments/assets/719b1568-4434-41fa-9a45-778cf1468873" />
+
   
 ## Presentes:  
 Todas as fases possuem três presentes, os presentes escolhidos para representar o feriado e suas descrições são:  
 * Presente Ruim: Caixa de bombom normal, Uma caixa com diversos tipos de chocolate, uma ótima escolha para quem busca um melhor custo benefício , mas ninguém garante que você não pegou isso de ultima por ter se esquecido dessa data importante.    
 
-<p align="center">
 <img width="200" height="150" alt="caixa de bombom normal" src="https://github.com/user-attachments/assets/61bf846b-3d44-4fb2-bad0-d6e3fa1dada3" />
 
 * Presente Bom: Caixa de coração, Um coração cheio de chocolates dentro é tudo para seu parceiro, mostra carinho e dedicação na escolha do presente. Mas é comida não dura muito  
 
-<p align="center">
 <img width="200" height="150" alt="caixa de bombom coracao" src="https://github.com/user-attachments/assets/1e11a0fa-ba3b-4453-b6fe-339d4837f577" />
 
 * Presente maravilhoso: Urso de pelúcia, Quem não quer ganhar um ursinho de pelúcia do ursão ou ursona que chamamos de companheiro, não é mesmo?  
 
-<p align="center">
 <img width="150" height="200" alt="urso texturizado" src="https://github.com/user-attachments/assets/7f3e5f37-c5bd-44cd-9a16-9115cf441eb8" />  
   
 ### Observação:
