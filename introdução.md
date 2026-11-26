@@ -10,7 +10,7 @@ Ambientado dentro de um supermercado, o jogo apresenta diferentes fases inspirad
 Além de proporcionar entretenimento, Timmy: Build Your Dates também busca apresentar e promover os produtos presentes no e-commerce Sakolla, integrando a experiência de jogo à proposta comercial da plataforma.
 
 # Sinopse
-"Se você gosta de ir ao mercado e, acima de tudo, é um grande romântico, prepare-se para embarcar em Timmy: Build Your Dates! Nesta divertida aventura de plataforma, você acompanhará o Grande Timmy em uma missão para reconquistar o coração de Maia ao longo das principais datas comemorativas do ano.
+"Se você gosta de ir ao mercado e, acima de tudo, é um grande romântico, prepare-se para embarcar em Timmy: Build Your Dates! Nesta divertida aventura de plataforma, você acompanhará o Grande Timmy em uma missão para reconquistar o coração de Nala ao longo das principais datas comemorativas do ano.
 
 Guiado pelo misterioso Guru do Amor, Mr. Savage, Timmy deverá explorar o gigantesco sakkola em busca dos presentes perfeitos, enfrentando desafios, obstáculos e aproveitando promoções imperdíveis pelo caminho.
 
