@@ -26,7 +26,7 @@ Todas as fases possuem três presentes, os presentes escolhidos para representar
 
 <img width="250" height="250" alt="Captura_de_tela_2026-10-14_170706" src="https://github.com/user-attachments/assets/c6ab93d8-f441-4e24-a1ee-3d612dd2641e" />
 
-* **Presente bom: Coelho chocolatudinho**, Um coelho com de chocolate, dentro de uma fina capa dourada. Um doce muito saboroso que te faz lamber os dedinhos do seu amor rsrs.
+* **Presente bom: Coelho chocolatudinho**, Um coelho de chocolate, dentro de uma fina capa dourada. Um doce muito saboroso que te faz lamber os dedinhos do seu amor rsrs.
 
 <img width="250" height="250" alt="coelho dourado" src="https://github.com/user-attachments/assets/aa51c8cf-a1d3-4491-bad2-cb428c4ed2dd" />
 
