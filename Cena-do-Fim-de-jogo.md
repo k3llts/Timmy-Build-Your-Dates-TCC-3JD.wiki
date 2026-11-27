@@ -3,6 +3,7 @@ A cena final do jogo possui apenas uma tela, feita no canvas da unity, com um fu
 * Um texto escrito "Você pode fazer melhor pelo seu amor" ou "Pontuação perfeita", dependendo de quais presentes o jogador coletou.
 * Imagens de três estrelas que representam a pontuação, essas estrelas são administradas via código, a quantidade de estrelas que vão estar acesas depende da quantidade de pontos que o jogador conseguiu no decorrer das fases.
 * No canto superior esquerdo da tela, um botão escrito "Menu", que leva o jogador ao menu inicial.  
+* Se o jogador tiver uma pontuação perfeita vai tocar uma cutscene final, emotiva e feliz sobre o timmy presenteando a namorada.
 IMAGEM DA CENA  
 
 ## Contagem de pontos:
@@ -22,4 +23,9 @@ Pra conseguir a estrela sorridente, a segunda estrela, o jogador precisa consegu
 
 * ### Feliz:
 O necessário para conseguir esta estrela, é uma pontuação de '300' pontos, ou seja perfeita, é o equivalente a conseguir coletar todos os três presentes de raridade "Maravilhoso". Ao conseguir esta estrela o jogador também consegue as estrelas "Normal" e "Sorridente".  
-<img width="200" height="250" alt="30 Sem Título_20261124185330" src="https://github.com/user-attachments/assets/0d998b2b-5c14-427f-a23e-359b7b3bf03f" />
+<img width="200" height="250" alt="30 Sem Título_20261124185330" src="https://github.com/user-attachments/assets/0d998b2b-5c14-427f-a23e-359b7b3bf03f" />  
+
+## Músicas  
+### A cena do fim terá duas músicas.
+* A música inicial da cena é animada e rápida, uma música simples e pequena que toca ao inicio da cena, tem o objetivo de deixar óbvio que o final foi alcançado, e que agora é hora do jogador ser recompensado.
+* A segunda está na cutscene, a música tocada na cutscene tem o objetivo de gerar emoção no jogador, a música é lenta e feita para complementar o fundo sem roubar a cena, o jogador deve sentir uma felicidade e satisfação pelas suas escolhas e seu esforço, demonstrando que o trabalho duro valeu a pena.
