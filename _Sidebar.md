@@ -13,3 +13,5 @@
  - [Andar e Pular](Mecânicas-básicas-Andar-e-Pular)
  - [Levantar braços](Mecânicas-Levantar-braços)
  - [Grudar mãos](Mecânicas-Grudar-mãos)
+ - [Presentes](Presentes)
+ - [Animação](Animação)
