@@ -6,6 +6,8 @@ Para a criação da animação, o processo precisou ser diferente do convenciona
   
 * Essa parte é bem mais simples e tem tudo escrito nos comentários, mas o que ela faz é, caso o alvo da animação tenha sido escolhido isso vai salvar as posições iniciais do alvo e do objeto onde está o código, fazendo com que qualquer movimento do objeto alvo seja copiado de forma limpa.
 
+***
+
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/0bb932c8-c56b-4203-9da5-9645a2044438" />
   
 * private Quaternion ArrumarValor(Quaternion rotacaoNoMundo): Cria uma nova função chamada "ArrumarValor", ela recebe uma direção comum do jogo (rotacaoNoMundo) para poder traduzir ela.
@@ -17,11 +19,15 @@ Para a criação da animação, o processo precisou ser diferente do convenciona
 * resultado *= Quaternion.Inverse(rotacaoNoMundo) * rotacaoInicialObjeto: Calcula a diferença entre a posição em que a peça nasceu no jogo e a nova posição para onde queremos girar ela.
 * • return resultado: Entrega o valor final já "traduzido" e pronto para ser usado pelo motor que vimos na imagem anterior.
 
+***
+
 <img width="900" height="250" alt="image" src="https://github.com/user-attachments/assets/39c7edf3-24db-454a-a338-513e45d1e603" />
 Por ultimo mas não menos importante, depois de ajustar os valores de direção e rotação é hora de copiar o alvo.
 * Quaternion diferencaDeGiro = Alvoanimacao.rotation * Quaternion.Inverse(rotacaoInicialAlvo): Compara a posição atual do Alvoanimacao com a posição em que ele começou o jogo. Isso descobre exatamente quantos graus ele girou até agora.
 * Quaternion rotacaoDesejada = diferencaDeGiro * rotacaoInicialObjeto;: Pega a posição original da nossa peça física e aplica exatamente aquele mesmo giro que o Alvoanimacao fez.
 * • junta.targetRotation = ArrumarValor(rotacaoDesejada): Passa esse giro desejado pelo "tradutor" que vimos na imagem anterior (ArrumarValor) e entrega a ordem final para o motor da junta executar o movimento.
+
+***
 
 ## Conclusão:
 Foi extremamente dificil fazer esse código funcionar, para conseguir isso foram necessários conhecimentos vindos de fora, principalmente videos do youtube sobre o uso das joints, pois o processo precisa de muitos cálculos dentro da própria engine. Aqui está o resultado:
