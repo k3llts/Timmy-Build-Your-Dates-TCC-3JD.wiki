@@ -1,5 +1,6 @@
 ## 1. Primeiras impressões
  - [Introdução](introdução)
+ - [Introdução](Diagrama)
 
 ## 2. Cenas
  - [Cena do Menu Inicial](Cena-do-Menu-Inicial)
