@@ -17,15 +17,18 @@ Para a criação da animação, o processo precisou ser diferente do convenciona
 * Quaternion espacoDaJoint = Quaternion.LookRotation(frente, cima): Junta essas três direções (direita, frente e cima) para montar um tipo de "bússola própria" da junta.
 * Quaternion resultado = Quaternion.Inverse(espacoDaJoint): Começa o cálculo da tradução virando essa bússola ao contrário para alinhar os pontos de partida.
 * resultado *= Quaternion.Inverse(rotacaoNoMundo) * rotacaoInicialObjeto: Calcula a diferença entre a posição em que a peça nasceu no jogo e a nova posição para onde queremos girar ela.
-* • return resultado: Entrega o valor final já "traduzido" e pronto para ser usado pelo motor que vimos na imagem anterior.
+* return resultado: Entrega o valor final já "traduzido" e pronto para ser usado pelo motor que vimos na imagem anterior.
 
 ***
 
 <img width="900" height="250" alt="image" src="https://github.com/user-attachments/assets/39c7edf3-24db-454a-a338-513e45d1e603" />
-Por ultimo mas não menos importante, depois de ajustar os valores de direção e rotação é hora de copiar o alvo.
-* Quaternion diferencaDeGiro = Alvoanimacao.rotation * Quaternion.Inverse(rotacaoInicialAlvo): Compara a posição atual do Alvoanimacao com a posição em que ele começou o jogo. Isso descobre exatamente quantos graus ele girou até agora.
-* Quaternion rotacaoDesejada = diferencaDeGiro * rotacaoInicialObjeto;: Pega a posição original da nossa peça física e aplica exatamente aquele mesmo giro que o Alvoanimacao fez.
-* • junta.targetRotation = ArrumarValor(rotacaoDesejada): Passa esse giro desejado pelo "tradutor" que vimos na imagem anterior (ArrumarValor) e entrega a ordem final para o motor da junta executar o movimento.
+Por ultimo mas não menos importante, depois de ajustar os valores de direção e rotação é hora de copiar o alvo.  
+  
+* Quaternion diferencaDeGiro = Alvoanimacao.rotation * Quaternion.Inverse(rotacaoInicialAlvo): Compara a posição atual do Alvoanimacao com a posição em que ele começou o jogo. Isso descobre exatamente quantos graus ele girou até agora.  
+  
+* Quaternion rotacaoDesejada = diferencaDeGiro * rotacaoInicialObjeto;: Pega a posição original da nossa peça física e aplica exatamente aquele mesmo giro que o Alvoanimacao fez.  
+  
+* junta.targetRotation = ArrumarValor(rotacaoDesejada): Passa esse giro desejado pelo "tradutor" que vimos na imagem anterior (ArrumarValor) e entrega a ordem final para o motor da junta executar o movimento.
 
 ***
 
