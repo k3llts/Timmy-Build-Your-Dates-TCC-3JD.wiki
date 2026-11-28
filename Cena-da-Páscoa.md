@@ -18,8 +18,10 @@ Para a páscoa as decorações são simples, mantém a tradição dos ovos de p�
 * Patinhas de coelho:
 <img width="250" height="150" alt="image (1)" src="https://github.com/user-attachments/assets/ec5f1775-fb85-4971-9b24-1de9be2c80ae" />
 
-* parreira de ovos:
-<img width="300" height="200" alt="image (2)" src="https://github.com/user-attachments/assets/ec5c6a27-70b0-4b9a-b408-76282bd75da6" />
+* Ovinhos: 
+<img width="228" height="310" alt="Captura_de_tela_2026-11-27_063952" src="https://github.com/user-attachments/assets/6885a14d-f6cc-4318-b493-4d8fa321545f" />
+ 
+
 
 ## Música:  
 Para a páscoa, a intenção ao criar a música é deixar o jogador alegre, pensando em um coelhinho saltitante a animado, o que queremos é que os jogadores, enquanto a procura dos presente, sintam vontade de correr e pular como crianças, enquanto exploram o mercado, e junto a cada um dos presentes simbólicos da data, faze-los relembrar a infância.
