@@ -11,7 +11,12 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 
   
 ## Decorações:  
- Vai ter ainda, com imagem
+* ### Banco com coração:  
+<img width="350" height="300" alt="image (3)" src="https://github.com/user-attachments/assets/3fcf8ffa-9432-46a5-a2bd-764c97ce70eb" />
+
+* ### Balão de coração:
+<img width="350" height="450" alt="image (2)" src="https://github.com/user-attachments/assets/b4134915-81e3-4cb2-a3bd-21a131d45a92" />
+
 
 ## Música:
  A música temática para a fase de dia dos namorados é uma música com um ritmo mais lento e tranquilo, mas não é algo completamente parado. Um som que consegue encontrar equilíbrio entre uma melodia calma e um toque animado, com o objetivo de passar um conforto caloroso, fazendo o jogador sentir algo quase romântico durante a fase.  
