@@ -4,7 +4,8 @@ A cena final do jogo possui apenas uma tela, feita no canvas da unity, com um fu
 * Imagens de três estrelas que representam a pontuação, essas estrelas são administradas via código, a quantidade de estrelas que vão estar acesas depende da quantidade de pontos que o jogador conseguiu no decorrer das fases.
 * No canto superior esquerdo da tela, um botão escrito "Menu", que leva o jogador ao menu inicial.  
 * Se o jogador tiver uma pontuação perfeita vai tocar uma cutscene final, emotiva e feliz sobre o timmy presenteando a namorada.
-IMAGEM DA CENA  
+<img width="900" height="400" alt="Captura de tela 2026-11-27 194323" src="https://github.com/user-attachments/assets/fee2b1b7-7237-4a5b-90bc-c0bc4c19d177" />
+ 
 
 ## Contagem de pontos:
 Para contar os pontos foi utilizada uma variável "static", esse tipo de variável são únicas e são mantidas mesmo com o decorrer das cenas. Logo sempre que um presente passa pelo caixa de auto atendimento, e o jogador passa de fase, o valor do presente, que depende da qualidade dele, é adicionado a essa variável, pois seu valor não será perdido durante a troca de cenas.  
