@@ -8,7 +8,8 @@ Dentro da gamificação do mercado Sakkola, existem um total de cinco cenas, e t
 * máquina de auto atendimento.
 
 <p align="center">
-<img width="800" height="450" alt="mas bá" src="https://github.com/user-attachments/assets/23f492bd-5f8d-4d3d-b47e-e8446dfb26b8" />  
+<img width="900" height="450" alt="Captura de tela 2026-12-05 195825" src="https://github.com/user-attachments/assets/b085ed61-b5f5-4a40-aded-efefa20f617f" />
+
   
 ## decorações:  
 Para a páscoa as decorações são simples, mantém a tradição dos ovos de páscoa e do coelhinho, então para enfeitar o mercado os modelos usados são, patinhas de coelho, que serão espalhadas pelo chão do mercado, e poderão indicar o local onde um presente estará escondido, uma parreira de ovos de páscoa, para deixar vários ovos à mostra, e possivelmente esconder um presente.
